@@ -1,3 +1,7 @@
+/* Scott Christopher Severn
+    Week01 - Exercise 1
+*/
+
 using System;
 
 class Program
